@@ -1,0 +1,3 @@
+indicator,type,threat,confidence,source,first_seen
+203.0.113.45,ip,SSH brute-force botnet node (DEMO DATA),85,demo-feed,2026-08-01
+198.51.100.23,ip,Payload staging server (DEMO DATA),90,demo-feed,2026-08-14

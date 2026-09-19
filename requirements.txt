@@ -1,0 +1,10 @@
+langgraph>=1.0
+langgraph-checkpoint-sqlite>=3.0
+ollama>=0.5
+qdrant-client>=1.10
+pydantic>=2.6
+streamlit>=1.50
+pandas>=2.0
+python-dotenv>=1.0
+pytest>=8.0
+# optional (memory forensics for the DFIR agent): volatility3
